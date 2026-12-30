@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Ritik Ray — Building what matters: Practical products, AI and automation" width="100%">
+  <img src="assets/banner.svg" alt="Ritik Ray — Building what matters: Practical products, AI, IoT and automation" width="100%">
 </p>
 
 ## About me
 
-I'm Ritik Ray, a builder interested in AI-powered products, automation, and software that solves real-world problems. I enjoy exploring a problem, designing a usable solution, and turning the idea into a working prototype.
+I'm Ritik Ray, a builder interested in AI-powered products, Internet of Things (IoT), automation, and software that solves real-world problems. I'm also working on IoT projects and exploring how hardware and software can work together. I enjoy exploring a problem, designing a usable solution, and turning the idea into a working prototype.
 
 ## Featured projects
 
@@ -18,10 +18,11 @@ I'm Ritik Ray, a builder interested in AI-powered products, automation, and soft
 
 ## Technical interests
 
-`Python` `JavaScript` `TypeScript` `React` `Node.js` `Flask` `SQLite` `AI integration`
+`Python` `JavaScript` `TypeScript` `React` `Node.js` `Flask` `SQLite` `AI integration` `IoT`
 
 - **Product thinking:** understand the problem before choosing a solution.
 - **AI and automation:** build useful workflows rather than AI for its own sake.
+- **Internet of Things:** explore connected devices, hardware-software integration, and practical real-world applications.
 - **Engineering:** keep interfaces simple, document setup, and test the behavior that matters.
 
 ---
