@@ -28,4 +28,4 @@ I'm Ritik Ray, a builder interested in AI-powered products, Internet of Things (
 ---
 
 <p align="center"><strong>Observe. Build. Test. Improve.</strong><br>
-<a href="https://github.com/mrritikray?tab=repositories">Explore my repositories</a></p>
+<a href="https://www.linkedin.com/in/ritik-ray-2b8380359/">Connect on LinkedIn</a> &nbsp;·&nbsp; <a href="https://github.com/mrritikray?tab=repositories">Explore my repositories</a></p>
